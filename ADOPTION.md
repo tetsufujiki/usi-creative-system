@@ -4,7 +4,7 @@
 
 | サイト | 固有資料・記録版 | 実装 | 継承体系 | 状態・留保 |
 |---|---|---|---|---|
-| Core | [usi-core / 7ba8b00](https://github.com/tetsufujiki/usi-core/blob/7ba8b00cc6c0b6a501731366ae9c022a84b8c0e6/USDL.md) | 3232073 | サイト固有・版番号なし | 公開確認・企業サイト固有 |
+| Core | [usi-core / aad0542](https://github.com/tetsufujiki/usi-core/blob/aad05420c8b381f6ad6cdc016af5034b927a59ad/USDL.md) | b226054 | サイト固有・版番号なし | 2026-12-19 JST 公開確認・企業サイト固有。Prism TOP、縦型NEWS、抽象表現のArchiveと下層 |
 | rec | [united-studio-lp / 51efa88](https://github.com/tetsufujiki/united-studio-lp/blob/51efa887436c53cb765238da0bc58a4551b500cb/USDL.md) | 1b2c26b | サイト固有・版番号なし | 公開確認・録音LP固有 |
 | Studio | [usi-studio / 977ea75](https://github.com/tetsufujiki/usi-studio/blob/977ea752ef70bd2f2a8f731a3ccb0e74c8e29972/USDL.md) | b262884 | USI Creative System（版固定は下記） | 公開確認・HOME契約維持 |
 | Reserve | [usi-reserve-v0 / c06f135](https://github.com/tetsufujiki/usi-reserve-v0/blob/c06f135f804abed75a72ab9c8d95d8d0a9487578/USDL.md) | cad6b60 | USDL 3.0＋3.1追補 | 公開確認・予約B案・他用途は別基準 |
