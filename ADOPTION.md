@@ -4,7 +4,7 @@
 
 | サイト | 固有資料・記録版 | 実装 | 継承体系 | 状態・留保 |
 |---|---|---|---|---|
-| Core | [usi-core / 264cf7e](https://github.com/tetsufujiki/usi-core/blob/264cf7ed57526ff3d1b5fb53a7c7ec1424054b39/USDL.md) | 58eb376 | サイト固有・版番号なし | 2026-12-26 企業サイト固有。Prism TOP・Archive、NEWS 20周年とCONTACT単色波形を公開確認 |
+| Core | [usi-core / 6d0f534](https://github.com/tetsufujiki/usi-core/blob/6d0f534b6f8d1412bd1091fabcfc140bf49341c2/USDL.md) | edc6213 | サイト固有・版番号なし | 2027-01-01 企業サイト固有。TOPの右回りORB・作品直行・朗読作品検索・相談4窓口を公開確認。2026-12-26 Prism TOP・Archive、NEWS 20周年とCONTACT単色波形を公開確認 |
 | rec | [united-studio-lp / 930cf6d](https://github.com/tetsufujiki/united-studio-lp/blob/930cf6d316b414121ca2c5c9777e1f466ffb0956/USDL.md) | 2d802ac | サイト固有・版番号なし | 2026-12-31 録音LP固有。ガイド03・2時間予約導線と小型画面を公開確認 |
 | Studio | [usi-studio / 977ea75](https://github.com/tetsufujiki/usi-studio/blob/977ea752ef70bd2f2a8f731a3ccb0e74c8e29972/USDL.md) | b262884 | USI Creative System（版固定は下記） | 公開確認・HOME契約維持 |
 | Reserve | [usi-reserve-v0 / e8861be](https://github.com/tetsufujiki/usi-reserve-v0/blob/e8861be6fec01d6f505835922f3ae0108ec8408e/USDL.md) | 4900589 | USDL 3.0＋3.1追補 | 2026-12-31 予約B案・他用途は別基準。管理画面休日色・予約日時引継ぎと料金表示を公開確認 |
